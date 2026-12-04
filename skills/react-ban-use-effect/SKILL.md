@@ -38,6 +38,9 @@ repository policy.
    it; without a server-state layer, call the remaining effect a design gap.
 4. Run lint, type, and test gates plus the smallest real UI or hook check for
    the changed behavior.
+5. Report each replaced, kept, or flagged effect with its boundary or
+   replacement, plus the checks actually run and their results (or why a check
+   could not run).
 
 ## Legitimate Effects
 
@@ -70,6 +73,3 @@ dependency-array tuning.
 
 - Leave `useLayoutEffect`, `useInsertionEffect`, framework lifecycle APIs, and
   non-React effect systems alone, including in lint rules, unless requested.
-- Credit: adapted from Tyler Gibbs'
-  [`useeffect-ban`](https://github.com/tylergibbs1/useeffectban/tree/69d3252c58e33de3c28b3dae504ee13fc40aa137/skills/useeffect-ban)
-  (MIT), not vendored. Add its notice here before copying upstream text or code.

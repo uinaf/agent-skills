@@ -12,5 +12,11 @@ cd tools/skill-evals && npm ci && npm run lint && npm run audit
 
 Merging to `main` publishes; installs pin the commit SHA.
 
-Add a skill to the README table and to the catalog in ffss
-`skills/slopskills/references/catalog.md` in the same change.
+After adding or removing a skill here, update `skills/slopskills/references/catalog.md`
+in [uinaf/ffss](https://github.com/uinaf/ffss) in a follow-up change.
+
+## Attribution
+
+`skills/react-ban-use-effect` is adapted from Tyler Gibbs'
+[`useeffect-ban`](https://github.com/tylergibbs1/useeffectban/tree/69d3252c58e33de3c28b3dae504ee13fc40aa137/skills/useeffect-ban)
+(MIT), not vendored. Add its license notice before copying upstream text or code.
