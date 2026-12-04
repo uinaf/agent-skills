@@ -31,8 +31,7 @@ repository policy.
    7. reviewed domain-specific hook for a real external system
 
    If none fits, state the external synchronization contract before keeping an
-   effect. [Replacements](references/replacements.md) covers the non-obvious
-   cases.
+   effect.
 3. Preserve the repository's framework, data layer, lint shape, and dependency
    policy. Add a library only when the request or repository policy authorizes
    it; without a server-state layer, call the remaining effect a design gap.
