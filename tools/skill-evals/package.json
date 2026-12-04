@@ -3,10 +3,10 @@
   "private": true,
   "description": "npm surface for skillcheck lint (uinaf/skillcheck)",
   "scripts": {
-    "lint": "skillcheck lint --root ../..",
+    "lint": "skillcheck lint --root ../.. && node check-readme.mjs",
     "audit": "npm audit --audit-level=high"
   },
   "devDependencies": {
-    "@uinaf/skillcheck": "1.7.7"
+    "@uinaf/skillcheck": "1.7.8"
   }
 }
