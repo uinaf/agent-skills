@@ -1,12 +1,12 @@
 {
   "name": "skill-evals",
   "private": true,
-  "description": "npm surface for skillcheck lint (uinaf/skillcheck)",
+  "description": "npm surface for skill lint (uinaf/agent-plugin-stuff)",
   "scripts": {
     "lint": "skillcheck lint --root ../.. && node check-readme.mjs",
     "audit": "npm audit --audit-level=high"
   },
   "devDependencies": {
-    "@uinaf/skillcheck": "1.7.8"
+    "@uinaf/agent-plugin-stuff": "2.1.0"
   }
 }
