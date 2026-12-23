@@ -10,8 +10,6 @@ in [uinaf/ffss](https://github.com/uinaf/ffss). Each skill is a package under
 cd tools/skill-evals && npm ci && npm run lint && npm run audit
 ```
 
-Merging to `main` publishes; installs pin the commit SHA.
-
 After adding or removing a skill here, update `skills/slopskills/references/catalog.md`
 in [uinaf/ffss](https://github.com/uinaf/ffss) in a follow-up change.
 
