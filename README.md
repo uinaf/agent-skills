@@ -14,7 +14,7 @@ npx skills add uinaf/agent-skills --skill react-ban-use-effect
 |---|---|
 | [react-ban-use-effect](skills/react-ban-use-effect/SKILL.md) | Replace direct React `useEffect` calls with clearer patterns, or enforce a no-direct-effect policy |
 
-Picking skills by stack: `slopskills` in [uinaf/ffss](https://github.com/uinaf/ffss).
+To pick skills by stack, see the [FFSS stack catalog](https://github.com/altaywtf/ffss/blob/main/skills/build/references/stack/catalog.md).
 
 ## License
 

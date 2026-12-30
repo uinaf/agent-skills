@@ -1,7 +1,7 @@
 # Agent Guide
 
 `uinaf/agent-skills` holds repository-local stack skills; workflow skills live
-in [uinaf/ffss](https://github.com/uinaf/ffss). Each skill is a package under
+in [FFSS](https://github.com/altaywtf/ffss). Each skill is a package under
 `skills/<name>/`; eval scenarios live in `evals/<name>/<scenario>/`.
 
 ## Gate
@@ -10,8 +10,9 @@ in [uinaf/ffss](https://github.com/uinaf/ffss). Each skill is a package under
 cd tools/skill-evals && npm ci && npm run lint && npm run audit
 ```
 
-After adding or removing a skill here, update `skills/slopskills/references/catalog.md`
-in [uinaf/ffss](https://github.com/uinaf/ffss) in a follow-up change.
+After adding or removing a skill here, update the
+[FFSS stack catalog](https://github.com/altaywtf/ffss/blob/main/skills/build/references/stack/catalog.md)
+in a follow-up change.
 
 ## Attribution
 
