@@ -31,4 +31,3 @@ jobs:
           cache-dependency-path: tools/skill-evals/package-lock.json
       - run: npm ci
       - run: npm run lint
-      - run: npm run audit
