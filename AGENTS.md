@@ -11,7 +11,7 @@ cd tools/skill-evals && npm ci && npm run lint
 ```
 
 After adding or removing a skill here, update the
-[FFSS stack catalog](https://github.com/altaywtf/ffss/blob/main/skills/build/references/stack/catalog.md)
+[FFSS stack guide](https://github.com/altaywtf/ffss/blob/main/skills/build/references/stack.md)
 in a follow-up change.
 
 ## Attribution
