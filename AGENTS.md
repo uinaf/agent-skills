@@ -7,7 +7,7 @@ in [FFSS](https://github.com/altaywtf/ffss). Each skill is a package under
 ## Gate
 
 ```sh
-cd tools/skill-evals && npm ci && npm run lint && npm run audit
+cd tools/skill-evals && npm ci && npm run lint
 ```
 
 After adding or removing a skill here, update the

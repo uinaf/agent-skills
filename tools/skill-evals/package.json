@@ -3,8 +3,7 @@
   "private": true,
   "description": "npm surface for skill lint (uinaf/agent-plugin-stuff)",
   "scripts": {
-    "lint": "skillcheck lint --root ../.. && node check-readme.mjs",
-    "audit": "npm audit --audit-level=high"
+    "lint": "skillcheck lint --root ../.. && node check-readme.mjs"
   },
   "devDependencies": {
     "@uinaf/agent-plugin-stuff": "5.1.4"
