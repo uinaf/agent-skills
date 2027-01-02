@@ -1,4 +1,4 @@
-![agent-skills — stack skills for coding agents.](https://uinaf.dev/og/banner/agent-skills.png)
+![agent-skills — stack skills for coding agents.](assets/banner.webp)
 
 # uinaf/agent-skills
 
